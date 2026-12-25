@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mujahed Alissa — AI Engineer & WordPress Developer</title>
+<meta name="description" content="Mujahed Alissa, AI engineer and WordPress developer in Jordan. Explore selected websites and an interactive machine learning experiment.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:25px}body{margin:0;background:#f8f7f2;color:#191a18;font:17px/1.55 Arial,sans-serif;--r:#cf391c;--line:#ccccc4}main,header,footer{width:min(89%,1300px);margin:auto}a{color:inherit;text-decoration:none}button,input{font:inherit;cursor:pointer}button{color:inherit;background:none;border:none;padding:0}header,nav,.row,.actions,summary{display:flex;align-items:center;justify-content:space-between;gap:24px}header{height:90px;border-bottom:1px solid var(--line)}nav{gap:36px;font-size:15px}.brand{font-size:28px;letter-spacing:-2px;font-weight:900}.red,a:hover,button:hover{color:var(--r)}.pill{display:inline-flex;align-items:center;gap:23px;background:#191a18;color:white;border-radius:40px;padding:14px 23px;font-size:15px}.pill:hover{background:var(--r);color:white}.mono,small{font:12px/1.5 Consolas,'Courier New',monospace;text-transform:uppercase;letter-spacing:.09em}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;position:relative;padding:65px 0 76px;min-height:min(77vh,790px)}.intro{z-index:1;pointer-events:none}.intro a{pointer-events:auto}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--r);margin-right:9px}h1,h2,h3,p{margin:0}h1{font-size:clamp(80px,9.65vw,145px);letter-spacing:-.085em;line-height:.86;margin:34px 0}h1 span{font-family:Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.075em}h2{font-size:clamp(43px,5.4vw,82px);letter-spacing:-.065em;line-height:1.05;font-weight:500}h3{font-size:26px;letter-spacing:-.045em;line-height:1.2}.intro p{font-size:clamp(20px,2vw,30px);letter-spacing:-.045em;line-height:1.3}.actions{justify-content:start;gap:30px;margin-top:35px}.under{border-bottom:1px solid;padding:4px 0;font-size:15px}figure{margin:0;position:relative}#form{width:110%;margin-left:-6%;display:block;aspect-ratio:1.14}figcaption{position:absolute;bottom:-18px;left:0;right:0;color:#575852}section:not(.hero),footer{border-top:1px solid var(--line);padding:70px 0 90px}.heading{align-items:baseline;margin-bottom:45px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.copy{color:#53554f;margin-top:12px;max-width:52ch}.split{display:grid;grid-template-columns:1fr 1.15fr;gap:8%;align-items:center}.split h2,footer h2{margin:20px 0 26px}.lab{background:#eaeae3;padding:24px;border-radius:8px}#plot{display:block;width:100%;background:#fffef9;cursor:crosshair;margin-bottom:18px}input{accent-color:var(--r);width:100%}#result{display:block;margin-top:12px;font-size:15px}.entry{border-top:1px solid var(--line);padding:20px 0}.entry b{display:block;font-size:19px;letter-spacing:-.03em}.entry span{color:#565752;font-size:15px}footer .row{margin-top:65px}footer .email{font-size:clamp(21px,4vw,56px);letter-spacing:-.05em;border-bottom:2px solid}
+@media(max-width:850px){header{height:72px}nav{gap:18px;font-size:14px}.hero,.split,.cards{grid-template-columns:1fr;gap:40px}.hero{padding:54px 0 65px}.intro p{font-size:22px}h1{font-size:min(20vw,116px)}#form{width:100%;margin:0}figure{width:min(100%,500px);margin:auto}.heading{display:block}.heading small{display:block;margin-bottom:14px}.cards{max-width:550px;margin:auto}#links{grid-template-columns:1fr 1fr}.lab{padding:14px}section:not(.hero),footer{padding:50px 0}.actions{gap:22px}}
+@media(max-width:540px){#links{grid-template-columns:1fr}nav{gap:13px}header .brand{font-size:23px}.mono,small{font-size:10px}.pill{padding:13px 18px;gap:13px}nav a:last-child{display:none}.hero{gap:14px}.actions{margin-top:25px}.intro p{font-size:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.art svg{transition:none}}
+
+#language{padding:6px 16px;border:1px solid #898b84;border-radius:25px;font:600 15px/1.6 Arial}
+#language:hover{border-color:var(--r)}
+.brand,#links a,.email,#count{direction:ltr;unicode-bidi:isolate}
+.email{display:inline-block}
+[dir=rtl] body{font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+[dir=rtl] :is(h1,h1 span,h2,h3,.intro p,.entry b,.mono,small){letter-spacing:normal;line-height:1.4}
+[dir=rtl] h1{font-size:clamp(68px,8vw,119px);line-height:1.08;margin:23px 0}
+[dir=rtl] h1 span{font:normal 700 1em/1.15 Arial}
+[dir=rtl] h2{font-size:clamp(39px,4.7vw,70px);font-weight:bold}
+[dir=rtl] :is(.mono,small){font:14px/1.6 Tahoma,Arial,sans-serif}
+[dir=rtl] .dot{margin:0 0 0 9px}
+[dir=rtl] #form{margin:0 -6% 0 0}
+[dir=rtl] .cards svg{direction:ltr}
+@media(max-width:850px){[dir=rtl] #form{margin:0}[dir=rtl] h1{font-size:min(18vw,105px)}}
+@media(max-width:600px){header{gap:8px}nav{gap:12px;font-size:13px}#language{padding:4px 10px;font-size:13px}nav a:last-child{display:none}[dir=rtl] :is(.mono,small){font-size:12px}}
+@media(max-width:365px){nav{gap:8px;font-size:12px}#language{padding:3px 7px}.actions{gap:12px}.pill{padding:11px 13px}}
+
+body{background:#f9fafb;--r:#286f74;--line:#dfe6e8;color:#21303c;font-family:"Segoe UI",Arial,sans-serif}
+main,header,footer{max-width:1080px}
+header{height:74px}
+.brand{font-size:22px}
+.hero{min-height:0;padding:65px 0;grid-template-columns:1fr 1fr}
+h1,[dir=rtl] h1{font-size:clamp(40px,4.4vw,62px);font-weight:500;letter-spacing:-.055em;line-height:1.3;margin:12px 0}
+[dir=rtl] h1{letter-spacing:0;font-size:clamp(37px,4vw,53px)}
+h1 br,.intro p br{display:none}
+h1 span,[dir=rtl] h1 span{font:inherit;color:var(--r);margin-inline-start:.2em;letter-spacing:inherit}
+h1 b{display:none}
+.intro p,[dir=rtl] .intro p{font-size:18px;color:#586874;line-height:1.65;letter-spacing:0}
+.intro p br{display:block}
+.actions{margin-top:22px}.pill{padding:10px 19px;background:#286f74;font-size:14px}.under{font-size:14px}
+#waves{width:100%;color:#54999d;opacity:.76}
+section:not(.hero),footer{padding:46px 0}
+h2,[dir=rtl] h2{font-size:clamp(28px,3vw,38px);font-weight:500}
+.heading{align-items:center;flex-direction:row-reverse;margin-bottom:28px}
+.cards{max-width:none;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 12px}
+.cards a{display:flex;align-items:center;flex-direction:column;text-align:center;font-size:13px;line-height:1.4;gap:10px;overflow-wrap:anywhere}
+.icon{width:78px;height:78px;background:white;border:1px solid #e4eaed;border-radius:21px;display:grid;place-items:center;box-shadow:0 4px 12px #26485208;transition:transform .25s,box-shadow .25s}
+.icon img,.icon svg{width:45px;height:45px;object-fit:contain}
+.cards a:is(:hover,:focus-visible) .icon{transform:translateY(-5px);box-shadow:0 9px 22px #23455419}
+a:focus-visible{outline:2px solid var(--r);outline-offset:5px}
+.lab{background:#edf2f3}h3{font-size:21px}.entry b{font-size:17px;font-weight:500}.copy{font-size:16px}footer .email{font-size:clamp(18px,3vw,32px)}
+@media(max-width:900px){.cards{grid-template-columns:repeat(3,1fr)}.hero{gap:15px}.heading{display:flex}.heading small{margin:0}}
+@media(max-width:680px){#waves{display:none}.hero{grid-template-columns:1fr;padding:39px 0}.cards{grid-template-columns:repeat(3,1fr);gap:23px 9px}.icon{width:66px;height:66px;border-radius:18px}.icon svg,.icon img{width:39px;height:39px}.cards a{font-size:12px}.heading{gap:8px}section:not(.hero),footer{padding:32px 0}.intro p,[dir=rtl] .intro p{font-size:16px}}
+#cards h3{font-size:17px;font-weight:500;letter-spacing:normal;margin-bottom:22px;color:var(--r)}#wpTitle{border-top:1px solid var(--line);margin-top:32px;padding-top:28px}@media(min-width:901px){.cards{grid-template-columns:repeat(5,minmax(0,1fr))}}
+</style></head><body id="top">
+<header><a class="brand" href="#top" aria-label="Mujahed Alissa home">MA<span class="red">.</span></a><nav><a href="#work">Work</a><a href="#lab">AI Lab</a><a href="#about">About</a><a href="#contact">Contact ↗</a></nav><button id="language" lang="ar">العربية</button></header>
+<main>
+<section class="hero"><div class="intro"><div class="mono"><i class="dot"></i>Based in Jordan</div><h1>Mujahed<br><span>Alissa</span><b class="red">.</b></h1><p>AI Engineer &amp;<br>WordPress Developer</p><div class="actions"><a class="pill" href="#work">Explore work <span>↓</span></a><a class="under" href="#contact">Get in touch ↗</a></div></div>
+<svg id="waves" aria-hidden="true" viewBox="0 0 470 250" fill="none" stroke="currentColor" stroke-width="1"/></section>
+<section id="work"><div class="row heading"><small class="red">01 / Web development</small><h2>My work<span class="red">.</span></h2></div>
+<div id="cards"><h3 id="customTitle">Web Development</h3><div class="cards" id="custom" role="group" aria-labelledby="customTitle"></div><h3 id="wpTitle">WordPress websites</h3><div class="cards" id="wp" role="group" aria-labelledby="wpTitle"></div></div></section>
+<section class="split" id="lab"><div><small class="red">02 / AI Lab</small><h2>Who’s closest<span class="red">?</span></h2><h3>K-nearest neighbors</h3><p class="copy">How does a classifier decide where a new point belongs? Here, each nearby circle or square gets one vote. The majority wins.</p><p class="copy">Move the crosshair by clicking the plot or using the arrow keys. Change <i>k</i> to see how looking farther away can change the prediction.</p><p class="copy"><small>Interactive demo · Synthetic data</small></p></div>
+<div class="lab"><svg id="plot" tabindex="0" role="application" aria-label="Classification plot. Use arrow keys to move the query point." viewBox="0 0 460 300"></svg><div class="row"><label for="k">Neighbors</label><b id="count"></b></div><input type="range" min="1" max="15" value="5" step="2" id="k"><output id="result" aria-live="polite"></output></div></section>
+<section class="split" id="about"><div><small class="red">03 / Background</small><h2>About me<span class="red">.</span></h2><p class="copy">I’m Mujahed, an AI engineer and WordPress developer based in Jordan. My work spans data analysis and website design. I’ve built sites for businesses ranging from a dental lab to a printing company.</p><p class="copy">In machine learning, I’m interested in how models make decisions and how to explain those decisions visually.</p></div>
+<div><div class="entry"><b>Master’s in Computer Engineering</b><span>Kütahya Dumlupınar University</span></div><div class="entry"><b>Bachelor’s in Computer Science</b><span>Al-Balqa’ Applied University</span></div><div class="entry"><small class="red">Courses &amp; Certificates</small></div><div class="entry"><b>Cybersecurity Fundamentals</b><span dir="ltr">ZeroDay Academy · 2026</span></div><div class="entry"><b>Website Design &amp; Creation</b><span>Zoudne Smart Solutions · 2024</span></div><div class="entry"><b>Machine &amp; Deep Learning</b><span>Tahaluf Al Emarat Technical Solutions · 2023</span></div></div></section></main>
+<footer id="contact"><small class="red">04 / Contact</small><h2>Let’s talk<span class="red">.</span></h2><a class="email" href="mailto:mujahedaliss@gmail.com">mujahedaliss@gmail.com ↗</a><div class="row mono"><span>© Mujahed Alissa</span><a href="#top">Back to top ↑</a></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const customSites=['zekobarber.com','aevumjo.com','thamecogroup.com'];
+const portfolio=[
+["thamecogroup.com","THAMECO Group","#146e84","M21 7H35V21H49V35H35V49H21V35H7V21H21Z"],
+["jananjo.com","Janan","#53805b","M28 49V22M28 32Q5 33 8 11Q29 11 28 32ZM28 40Q27 18 49 18Q49 40 28 40Z"],
+["aevumjo.com","Aevum","#6054bc","M7 44L28 8L49 44H37L28 28L19 44ZM25 44H31"],
+["zekobarber.com","Zeko Barber","#90623d","M10 11H46L10 45H46M11 22L23 34M35 22L46 33M10 15H37M18 41H46"],
+['alamal-press.com','Al Amal Press','#ab5062','M13 21V8H43V21M14 39H7V21H49V39H42M14 32H42V49H14ZM21 39H35M41 26H43'],
+['solution-dl.com','Solution DL','#3977aa','M28 12C3 1 8 25 12 31S15 51 20 49S22 32 28 32S31 49 36 49S41 36 44 30S51 1 28 12ZM28 12L34 15'],
+['ulus-uae.com','ULUS','#207969','M10 12V31A18 18 0 0 0 46 31V12M19 8V31A9 9 0 0 0 37 31V8'],
+['ogaretjo.com','Ogaret','#996236','M13 27V17Q13 11 20 11H36Q43 11 43 17V27M9 41V26Q17 26 17 34H39Q39 26 47 26V41ZM14 41V47M42 41V47'],
+['naghamnabout.com','Nagham Nabout','#896394','M11 45V12L35 45V12M21 45V12L45 45V12'],
+['nahralhada.com','Nahr Al Hada','#388595','M6 18Q17 9 28 18T50 18M6 29Q17 20 28 29T50 29M6 40Q17 31 28 40T50 40'],
+['printa-sa.com','Printa','#b34e83','M13 47V10H32A14 14 0 0 1 32 38H23V47ZM23 20H31A4 4 0 0 1 31 28H23Z'],
+['dalil-press.com','Dalil Press','#41699f','M8 11Q18 9 28 16Q38 9 48 11V42Q38 40 28 47Q18 40 8 42ZM28 16V47M14 20L22 23M14 28L22 31'],
+['ahmadalabdullah.com','Ahmad Al Abdullah','#535773','M7 45L25 9L43 45H7M21 45L35 17L49 45H43'],
+['kclubt-kw.com','K Club T','#986c37','M13 9V47M43 9L19 28L43 47M32 28L46 17'],
+['solym-iq.com','Solym','#348578','M43 15C39 6 12 5 12 19S44 23 44 37S17 51 11 40M20 18L36 21M20 35L36 38'],
+['dukkan-jaddi-ltd.com','Dukkan Jaddi','#a85938','M8 24L14 10H42L48 24Q43 32 35 24Q28 32 21 24Q13 32 8 24ZM12 29V46H44V29M23 46V34H33V46'],
+['ellinia-cosmetics.com','Ellinia Cosmetics','#ac6282','M28 46Q2 43 7 20Q30 22 28 46Q54 43 49 20Q26 22 28 46ZM17 19Q19 12 28 6Q37 12 39 19'],
+['dalilakkom.com','Dalilakkom','#40719b','M28 50Q11 35 11 23A17 17 0 1 1 45 23Q45 35 28 50ZM35 23A7 7 0 1 1 21 23A7 7 0 1 1 35 23']
+];
+for(const [domain,name,color,path] of portfolio){
+ const link=document.createElement('a');
+ link.href='https://'+domain+'/';link.target='_blank';link.rel='noopener noreferrer';link.title=domain;link.dir='ltr';
+ link.innerHTML=`<span class="icon" style="color:${color}"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.2" aria-hidden="true"><path d="${path}"/></svg></span><span>${name}</span>`;
+ if(customSites.includes(domain)) $('custom').prepend(link); else $('wp').append(link);
+ const img=new Image();img.alt='';img.referrerPolicy='no-referrer';
+ img.onload=()=>{if(img.naturalWidth>=24)link.firstChild.replaceChildren(img)};
+ img.onerror=()=>{img.onerror=null;img.src=link.href+'favicon.ico'};
+ img.src='https://www.google.com/s2/favicons?sz=128&domain='+domain;
+}
+$('waves').innerHTML=Array.from({length:36},(_,i)=>`<path d="M0 ${112+i*1.5} C110 ${120-i*3.1} 120 ${8+i*6.6} 216 ${106+i*.9} S345 ${246-i*7.2} 470 ${98+i*1.8}"/>`).join('');
+
+const plot=$('plot'),k=$('k');
+let x=226,y=150;
+const pts=[[40,75],[87,38],[116,106],[155,55],[206,99],[82,155],[146,142],[70,224],[111,253],[172,207],[211,179],[186,263],[276,67],[258,232],[240,146],[275,110],[327,74],[371,42],[407,100],[303,158],[360,140],[420,181],[258,188],[312,222],[398,244],[348,267],[288,268],[179,115]];
+function classify(){
+const n=+k.value,order=pts.map(([a,b],i)=>({a,b,d:Math.hypot(a-x,b-y),red:i<14})).sort((p,q)=>p.d-q.d),near=order.slice(0,n),r=near.filter(p=>p.red).length;
+plot.innerHTML='<defs><pattern id="grid" width="23" height="25" patternUnits="userSpaceOnUse"><path d="M0 25V0H23" stroke="#e5e5de" fill="none"/></pattern></defs><rect width="460" height="300" fill="url(#grid)"/>'+near.map(p=>`<path d="M${x} ${y}L${p.a} ${p.b}" stroke="#777" stroke-dasharray="4 3"/>`).join('')+order.map(({a,b,red})=>red?`<circle cx="${a}" cy="${b}" r="6" fill="#cd3819"/>`:`<rect x="${a-6}" y="${b-6}" width="12" height="12" fill="#1b4f87"/>`).join('')+`<g transform="translate(${x} ${y})" stroke="#181916" stroke-width="2"><circle r="10" fill="white"/><path d="M-15 0H15M0 -15V15"/></g>`;
+$('count').textContent='k = '+n;$('result').textContent=document.documentElement.lang==='ar'?'التصنيف المتوقع هو '+(r>n/2?'دائرة حمراء':'مربع أزرق')+' · الأحمر '+r+' / الأزرق '+(n-r):'Prediction: '+(r>n/2?'red circle':'blue square')+' · Red '+r+' / Blue '+(n-r);
+}
+function move(a,b){x=Math.max(15,Math.min(445,a));y=Math.max(15,Math.min(285,b));classify()}
+plot.onclick=e=>{const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(plot.getScreenCTM().inverse());move(p.x,p.y)};
+plot.onkeydown=e=>{const v={ArrowUp:[0,-6],ArrowDown:[0,6],ArrowLeft:[-6,0],ArrowRight:[6,0]}[e.key];if(v){e.preventDefault();move(x+v[0],y+v[1])}};
+k.oninput=classify;classify();
+const translations={
+'#customTitle':'تطوير مواقع','#wpTitle':'مواقع ووردبريس',
+'nav a':['أعمالي','مختبر AI','عني','تواصل ↖'],
+'.intro .mono':'<i class="dot"></i>مقيم في الأردن',
+'h1':'مجاهد<br><span>العيسى</span><b class="red">.</b>',
+'.intro p':'مهندس ذكاء اصطناعي<br>ومطوّر ووردبريس',
+'.pill':'تصفّح أعمالي <span>↓</span>','.under':'تواصل معي ↖',
+'.heading small':'01 / تطوير المواقع','.heading h2':'أعمالي<span class="red">.</span>',
+'#lab small':['02 / مختبر الذكاء الاصطناعي','تجربة تفاعلية ببيانات افتراضية'],
+'#lab h2':'مَن الأقرب<span class="red">؟</span>','#lab h3':'خوارزمية أقرب الجيران (KNN)',
+'#lab p:nth-of-type(1)':'كيف نحدّد فئة نقطة جديدة؟ نعطي كل دائرة أو مربع من أقرب جيرانها صوتًا واحدًا، ثم نختار الفئة التي تحصد أغلبية الأصوات.',
+'#lab p:nth-of-type(2)':'انقر على الرسم أو استخدم مفاتيح الأسهم لتحريك المؤشر. غيّر عدد الجيران <i>k</i> ولاحظ كيف تتغيّر النتيجة عند احتساب نقاط أبعد.',
+'label':'عدد الجيران',
+'#about small':['03 / نبذة شخصية','الدورات والشهادات'],
+'#about h2':'عنّي<span class="red">.</span>',
+'#about p':['أنا مجاهد العيسى، مهندس ذكاء اصطناعي ومطوّر ووردبريس مقيم في الأردن. أعمل في تحليل البيانات وتصميم المواقع، وطوّرت مواقع لقطاعات متنوّعة منها طب الأسنان والطباعة والتغليف.','في مجال تعلّم الآلة، أهتمّ بفهم كيف تتخذ النماذج قراراتها، وكيف يمكن توضيحها بالرسم والتجربة.'],
+'.entry b':['ماجستير في هندسة الحاسوب','بكالوريوس في علم الحاسوب','أساسيات الأمن السيبراني','تصميم المواقع الإلكترونية وإنشاؤها','تعلّم الآلة والتعلّم العميق'],
+'.entry span':['جامعة كوتاهيا دوملوبينار','جامعة البلقاء التطبيقية','ZeroDay Academy · 2026','زدني للحلول الذكية · 2024','تحالف الإمارات للحلول التقنية · 2023'],
+'footer small':'04 / التواصل','footer h2':'لنتواصل<span class="red">.</span>','footer .row span':'© مجاهد العيسى','footer .row a':'العودة للأعلى ↑'
+};
+const fields=[];
+for(const [selector,values] of Object.entries(translations)){
+document.querySelectorAll(selector).forEach((el,i)=>fields.push([el,'innerHTML',el.innerHTML,Array.isArray(values)?values[i]:values]));
+}
+for(const [el,ar] of [[plot,'رسم التصنيف، استخدم مفاتيح الأسهم لتحريك النقطة'],[document.querySelector('.brand'),'مجاهد العيسى، الرئيسية']])fields.push([el,'ariaLabel',el.ariaLabel,ar]);
+fields.push([document,'title',document.title,'مجاهد العيسى — مهندس ذكاء اصطناعي ومطوّر ووردبريس']);
+function language(lang){
+const arabic=lang==='ar';
+document.documentElement.lang=lang;
+document.documentElement.dir=arabic?'rtl':'ltr';
+for(const [el,key,en,ar] of fields)el[key]=arabic?ar:en;
+$('language').textContent=arabic?'English':'العربية';
+$('language').lang=arabic?'en':'ar';
+classify();
+document.querySelectorAll('#cards a').forEach(a=>a.setAttribute('aria-label',a.textContent+(arabic?'، يفتح الموقع في تبويب جديد':' — open website in a new tab')));
+}
+const pref='mujahed-portfolio-lang';
+let initial='ar';
+try{if(localStorage.getItem(pref)==='en')initial='en'}catch{}
+language(initial);
+$('language').onclick=()=>{
+const lang=document.documentElement.lang==='ar'?'en':'ar';
+language(lang);try{localStorage.setItem(pref,lang)}catch{}
+};
+
+</script>
+</body></html>
